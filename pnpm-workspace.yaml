@@ -1,0 +1,11 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+  - 'e2e'
+
+onlyBuiltDependencies:
+  - '@prisma/engines'
+  - prisma
+  - '@tailwindcss/oxide'
+  - sharp
+  - unrs-resolver
